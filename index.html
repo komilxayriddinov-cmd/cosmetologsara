@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cosmetolog Sara — Кахарова Сарвиноз Хамидовна | Косметолог-эстетист, инъекционист в Ташкенте</title>
+  <meta
+    name="description"
+    content="Cosmetolog Sara — Сарвиноз Кахарова. Косметолог-эстетист, инъекционист в Ташкенте. Ботулинотерапия, биоревитализация, мезотерапия, контурная пластика, нитевой лифтинг, уходовые и аппаратные методики."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Social Bar (matching reference) -->
+  <div class="social-topbar" id="top">
+    <div class="container social-topbar__inner">
+      <div class="social-circles">
+        <a
+          href="https://t.me/sara_sara_21"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-circle"
+          aria-label="Telegram @sara_sara_21"
+          title="Telegram: @sara_sara_21"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M21 4L3.5 11.2c-.8.3-.8 1.4 0 1.7l4.4 1.5 1.7 5.2c.2.7 1.1.9 1.6.4l2.5-2.5 4.6 3.4c.6.4 1.5.1 1.7-.7L22 5.1c.2-.8-.5-1.4-1-.1z" />
+          </svg>
+        </a>
+        <a
+          href="https://www.instagram.com/sara_cosmetolog_21?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-circle"
+          aria-label="Instagram @sara_cosmetolog_21"
+          title="Instagram: @sara_cosmetolog_21"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+          </svg>
+        </a>
+        <a
+          href="tel:+998775002112"
+          class="social-circle"
+          aria-label="Позвонить +998 (77) 500-21-12"
+          title="+998 (77) 500-21-12"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
+          </svg>
+        </a>
+      </div>
+      <div class="topbar-auth">
+        <span class="topbar-auth__user" id="currentUserBadge" hidden></span>
+        <button type="button" class="topbar-auth__btn" id="openAdminBtn" hidden>
+          АДМИН-ПАНЕЛЬ
+        </button>
+        <button type="button" class="topbar-auth__btn" id="openAuthBtn">
+          ВХОД / РЕГИСТРАЦИЯ
+        </button>
+        <button type="button" class="topbar-auth__btn topbar-auth__btn--ghost" id="logoutBtn" hidden>
+          ВЫЙТИ
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Cosmetolog Sara — на главную">
+        <svg class="brand__icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="21" fill="#faf4ef" stroke="#b07563" stroke-width="1.2" />
+          <g transform="rotate(-45 24 24)">
+            <rect x="21" y="13" width="6" height="17" rx="1" fill="#ffffff" stroke="#222222" stroke-width="1.3" />
+            <line x1="24" y1="7" x2="24" y2="13" stroke="#b07563" stroke-width="1.5" stroke-linecap="round" />
+            <line x1="20" y1="7" x2="28" y2="7" stroke="#222222" stroke-width="1.4" stroke-linecap="round" />
+            <line x1="21" y1="18" x2="24" y2="18" stroke="#b07563" stroke-width="1.1" />
+            <line x1="21" y1="22" x2="24" y2="22" stroke="#b07563" stroke-width="1.1" />
+            <line x1="21" y1="26" x2="24" y2="26" stroke="#b07563" stroke-width="1.1" />
+            <path d="M23 30h2v4l-1 6-1-6v-4z" fill="#222222" />
+          </g>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__title">COSMETOLOG</span>
+          <span class="brand__name">Sara • Sarvinoz Kakharova</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#top" class="nav__link">ГЛАВНАЯ</a>
+        <a href="#about" class="nav__link">ОБО МНЕ</a>
+        <div class="nav__dropdown">
+          <a href="#services" class="nav__link nav__link--dropdown">
+            УСЛУГИ <span aria-hidden="true">⌄</span>
+          </a>
+          <div class="dropdown-menu">
+            <a href="#services" data-carousel-jump="0">Ботулинотерапия</a>
+            <a href="#services" data-carousel-jump="1">Мезотерапия и биоревитализация</a>
+            <a href="#services" data-carousel-jump="2">Аппаратная косметология</a>
+            <a href="#services" data-carousel-jump="3">Эстетика и пилинги</a>
+            <a href="#all-services">Смотреть все услуги</a>
+          </div>
+        </div>
+        <a href="#experience" class="nav__link">ОПЫТ</a>
+        <a href="#certificates" class="nav__link">СЕРТИФИКАТЫ</a>
+        <a href="#faq" class="nav__link">ВОПРОСЫ И ОТВЕТЫ</a>
+        <a href="#contacts" class="nav__link">КОНТАКТЫ</a>
+      </nav>
+
+      <div class="header__right">
+        <a href="tel:+998775002112" class="header__phone">+998 (77) 500-21-12</a>
+        <button
+          type="button"
+          class="burger"
+          id="burgerBtn"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav__inner">
+        <a href="#top" class="mobile-nav__link">ГЛАВНАЯ</a>
+        <a href="#about" class="mobile-nav__link">ОБО МНЕ</a>
+        <a href="#services" class="mobile-nav__link">УСЛУГИ</a>
+        <a href="#experience" class="mobile-nav__link">ОПЫТ И ОБРАЗОВАНИЕ</a>
+        <a href="#certificates" class="mobile-nav__link">СЕРТИФИКАТЫ</a>
+        <a href="#faq" class="mobile-nav__link">ВОПРОСЫ И ОТВЕТЫ</a>
+        <a href="#contacts" class="mobile-nav__link">КОНТАКТЫ</a>
+        <div class="mobile-nav__actions">
+          <a href="tel:+998775002112" class="btn btn--outline btn--full">+998 (77) 500-21-12</a>
+          <button type="button" class="btn btn--accent btn--full" data-open-booking>
+            ЗАПИСАТЬСЯ НА ПРИЁМ
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with Subtle Cosmetology Background & Specialist Portrait -->
+    <section class="hero">
+      <img src="assets/hero-bg.jpg" alt="" class="hero__bg-img" aria-hidden="true" />
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__eyebrow">COSMETOLOG SARA • Г. ТАШКЕНТ</div>
+          <h1 class="hero__title">Кахарова Сарвиноз Хамидовна</h1>
+          <p class="hero__role">Косметолог-эстетист, инъекционист (фельдшер)</p>
+          <p class="hero__desc">
+            Более 10 лет практического опыта в эстетической, аппаратной и инъекционной косметологии.
+            Индивидуальная диагностика кожи, сертифицированные препараты и строгое соблюдение
+            медицинских протоколов.
+          </p>
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <strong>10+ лет</strong>
+              <span>опыта работы</span>
+            </div>
+            <div class="hero__stat">
+              <strong>11+</strong>
+              <span>сертификатов школ</span>
+            </div>
+            <div class="hero__stat">
+              <strong>Klinika dr. Sattorov</strong>
+              <span>г. Ташкент</span>
+            </div>
+          </div>
+          <div class="hero__actions">
+            <button type="button" class="btn btn--warm" data-open-booking>
+              ЗАПИСАТЬСЯ НА ПРИЁМ
+            </button>
+            <a href="#services" class="btn btn--outline">
+              КОСМЕТОЛОГИЧЕСКИЕ УСЛУГИ
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero-portrait">
+            <img
+              src="assets/sara-portrait.jpg"
+              alt="Кахарова Сарвиноз Хамидовна — косметолог-эстетист, инъекционист"
+              class="hero-portrait__img"
+            />
+            <div class="hero-portrait__caption">
+              <strong>Кахарова Сарвиноз Хамидовна</strong>
+              <span>Klinika dr. Sattorov • г. Ташкент</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Services Carousel Section -->
+    <section class="section section--services" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Косметологические услуги</h2>
+          <span class="section-heading__line" aria-hidden="true"></span>
+          <p class="section-heading__sub">Нажмите на любую процедуру, чтобы узнать подробную информацию</p>
+        </div>
+
+        <div class="carousel-wrap">
+          <button
+            type="button"
+            class="carousel-arrow carousel-arrow--prev"
+            id="carouselPrev"
+            aria-label="Предыдущие услуги"
+          >
+            ‹
+          </button>
+
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="servicesCarousel">
+              <!-- Card 1 -->
+              <article class="photo-card" data-open-service="botox">
+                <img
+                  src="assets/service-botox.jpg"
+                  alt="Ботулинотерапия"
+                  class="photo-card__img"
+                />
+                <div class="photo-card__frame" aria-hidden="true"></div>
+                <div class="photo-card__label">БОТУЛИНОТЕРАПИЯ</div>
+              </article>
+
+              <!-- Card 2 -->
+              <article class="photo-card" data-open-service="meso">
+                <img
+                  src="assets/service-meso.jpg"
+                  alt="Мезотерапия и биоревитализация"
+                  class="photo-card__img"
+                />
+                <div class="photo-card__frame" aria-hidden="true"></div>
+                <div class="photo-card__label">МЕЗОТЕРАПИЯ</div>
+              </article>
+
+              <!-- Card 3 -->
+              <article class="photo-card" data-open-service="hardware">
+                <img
+                  src="assets/service-device.jpg"
+                  alt="Аппаратная косметология"
+                  class="photo-card__img"
+                />
+                <div class="photo-card__frame" aria-hidden="true"></div>
+                <div class="photo-card__label">АППАРАТНЫЙ УХОД</div>
+              </article>
+
+              <!-- Card 4 -->
+              <article class="photo-card" data-open-service="peelings">
+                <img
+                  src="assets/service-care.jpg"
+                  alt="Чистка лица, пилинги и эстетика"
+                  class="photo-card__img"
+                />
+                <div class="photo-card__frame" aria-hidden="true"></div>
+                <div class="photo-card__label">ЧИСТКА И ПИЛИНГИ</div>
+              </article>
+
+              <!-- Card 5 -->
+              <article class="photo-card" data-open-service="threads">
+                <img
+                  src="assets/service-botox.jpg"
+                  alt="Нитевой лифтинг COG, MONO, White Ever"
+                  class="photo-card__img"
+                />
+                <div class="photo-card__frame" aria-hidden="true"></div>
+                <div class="photo-card__label">НИТЕВОЙ ЛИФТИНГ</div>
+              </article>
+
+              <!-- Card 6 -->
+              <article class="photo-card" data-open-service="contour">
+                <img
+                  src="assets/service-meso.jpg"
+                  alt="Контурная пластика"
+                  class="photo-card__img"
+                />
+                <div class="photo-card__frame" aria-hidden="true"></div>
+                <div class="photo-card__label">КОНТУРНАЯ ПЛАСТИКА</div>
+              </article>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            class="carousel-arrow carousel-arrow--next"
+            id="carouselNext"
+            aria-label="Следующие услуги"
+          >
+            ›
+          </button>
+        </div>
+
+        <div class="section-cta">
+          <a href="#all-services" class="btn btn--outline" id="toggleAllServicesBtn">
+            СМОТРЕТЬ ВСЕ УСЛУГИ
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Services Directory -->
+    <section class="section section--gray" id="all-services">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Полный перечень процедур</h2>
+          <span class="section-heading__line" aria-hidden="true"></span>
+        </div>
+
+        <div class="filter-bar" id="serviceTabs" role="tablist" aria-label="Категории процедур">
+          <button type="button" class="filter-btn is-active" data-service-filter="all" role="tab" aria-selected="true">
+            ВСЕ НАПРАВЛЕНИЯ
+          </button>
+          <button type="button" class="filter-btn" data-service-filter="injection" role="tab" aria-selected="false">
+            ИНЪЕКЦИОННАЯ КОСМЕТОЛОГИЯ
+          </button>
+          <button type="button" class="filter-btn" data-service-filter="threads" role="tab" aria-selected="false">
+            НИТЕВОЙ ЛИФТИНГ
+          </button>
+          <button type="button" class="filter-btn" data-service-filter="aesthetic" role="tab" aria-selected="false">
+            ЭСТЕТИКА И ПИЛИНГИ
+          </button>
+          <button type="button" class="filter-btn" data-service-filter="hardware" role="tab" aria-selected="false">
+            АППАРАТНЫЕ МЕТОДИКИ
+          </button>
+        </div>
+
+        <div class="services-list" id="servicesGrid">
+          <article class="service-box" data-category="injection" data-open-service="botox">
+            <div class="service-box__cat">Инъекционная косметология</div>
+            <h3>Ботулинотерапия</h3>
+            <p>
+              Коррекция мимических морщин сертифицированными ботулотоксинами Rentox и Liztox с
+              сохранением естественной мимики.
+            </p>
+            <div class="service-box__actions">
+              <button type="button" class="service-box__btn" data-open-service="botox">Подробнее</button>
+              <button type="button" class="service-box__btn service-box__btn--accent" data-open-booking data-procedure="Ботулинотерапия">
+                Записаться →
+              </button>
+            </div>
+          </article>
+
+          <article class="service-box" data-category="injection" data-open-service="meso">
+            <div class="service-box__cat">Инъекционная косметология</div>
+            <h3>Биоревитализация и мезотерапия</h3>
+            <p>
+              Глубокое увлажнение, восстановление тонуса кожи, витаминные комплексы и
+              нейромезолифтинг.
+            </p>
+            <div class="service-box__actions">
+              <button type="button" class="service-box__btn" data-open-service="meso">Подробнее</button>
+              <button type="button" class="service-box__btn service-box__btn--accent" data-open-booking data-procedure="Биоревитализация и мезотерапия">
+                Записаться →
+              </button>
+            </div>
+          </article>
+
+          <article class="service-box" data-category="injection" data-open-service="contour">
+            <div class="service-box__cat">Инъекционная косметология</div>
+            <h3>Контурная пластика</h3>
+            <p>
+              Моделирование овала лица, коррекция губ, носогубных складок, глютеопластика и
+              мезодиссолюция.
+            </p>
+            <div class="service-box__actions">
+              <button type="button" class="service-box__btn" data-open-service="contour">Подробнее</button>
+              <button type="button" class="service-box__btn service-box__btn--accent" data-open-booking data-procedure="Контурная пластика">
+                Записаться →
+              </button>
+            </div>
+          </article>
+
+          <article class="service-box" data-category="threads" data-open-service="threads">
+            <div class="service-box__cat">Нитевой лифтинг</div>
+            <h3>Мезонити, нити COG и MONO</h3>
+            <p>
+              Тредлифтинг лица и тела, подтяжка и армирование кожи, а также подтяжка груди нитями
+              «MONO» и лифтинг нитями «COG».
+            </p>
+            <div class="service-box__actions">
+              <button type="button" class="service-box__btn" data-open-service="threads">Подробнее</button>
+              <button type="button" class="service-box__btn service-box__btn--accent" data-open-booking data-procedure="Нитевой лифтинг (COG, MONO, White Ever)">
+                Записаться →
+              </button>
+            </div>
+          </article>
+
+          <article class="service-box" data-category="threads" data-open-service="white-ever">
+            <div class="service-box__cat">Нитевой лифтинг</div>
+            <h3>Армирование лица нитями White Ever</h3>
+            <p>
+              Создание плотного коллагенового каркаса и деликатное омоложение овала лица по
+              сертифицированному протоколу.
+            </p>
+            <div class="service-box__actions">
+              <button type="button" class="service-box__btn" data-open-service="white-ever">Подробнее</button>
+              <button type="button" class="service-box__btn service-box__btn--accent" data-open-booking data-procedure="Армирование лица нитями White Ever">
+                Записаться →
+              </button>
+            </div>
+          </article>
+
+          <article class="service-box" data-category="aesthetic" data-open-service="cleaning">
+            <div class="service-box__cat">Эстетика и уход</div>
+            <h3>Чистка лица, массажи, маски и депиляция</h3>
+            <p>
+              Комплексное очищение кожи, лимфодренажные и моделирующие массажи, профессиональные
+              маски и подбор домашнего ухода.
+            </p>
+            <div class="service-box__actions">
+              <button type="button" class="service-box__btn" data-open-service="cleaning">Подробнее</button>
+              <button type="button" class="service-box__btn service-box__btn--accent" data-open-booking data-procedure="Чистка лица, массажи, маски и депиляция">
+                Записаться →
+              </button>
+            </div>
+          </article>
+
+          <article class="service-box" data-category="aesthetic" data-open-service="peelings">
+            <div class="service-box__cat">Эстетика и уход</div>
+            <h3>Химические пилинги и лечение гиперпигментации</h3>
+            <p>
+              Протоколы GIGI, MCCM и Mesoestetic (Cosmelan, Dermamelan) для лечения акне,
+              возрастных изменений и пигментации.
+            </p>
+            <div class="service-box__actions">
+              <button type="button" class="service-box__btn" data-open-service="peelings">Подробнее</button>
+              <button type="button" class="service-box__btn service-box__btn--accent" data-open-booking data-procedure="Химические пилинги и лечение гиперпигментации">
+                Записаться →
+              </button>
+            </div>
+          </article>
+
+          <article class="service-box" data-category="hardware" data-open-service="hardware">
+            <div class="service-box__cat">Аппаратные методики</div>
+            <h3>Аппаратная косметология и диагностика кожи</h3>
+            <p>
+              Работа на профессиональном косметологическом оборудовании, диагностика кожи лица и
+              тела, составление персонального плана ухода.
+            </p>
+            <div class="service-box__actions">
+              <button type="button" class="service-box__btn" data-open-service="hardware">Подробнее</button>
+              <button type="button" class="service-box__btn service-box__btn--accent" data-open-booking data-procedure="Аппаратная косметология и диагностика кожи">
+                Записаться →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Specialist Section -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-grid__media">
+          <img
+            src="assets/hero-clinic.jpg"
+            alt="Кабинет косметолога Cosmetolog Sara в Klinika dr. Sattorov"
+            class="about-grid__img"
+          />
+        </div>
+        <div class="about-grid__content">
+          <div class="section-heading section-heading--left">
+            <h2>Кахарова Сарвиноз Хамидовна</h2>
+            <span class="section-heading__line" aria-hidden="true"></span>
+          </div>
+          <p class="lead-subtitle">Косметолог-эстетист, инъекционист (фельдшер) • Стаж более 10 лет</p>
+          <p class="body-text">
+            Опытный косметолог (фельдшер) с более чем 10-летним стажем. Специалист широкого профиля
+            с глубокими знаниями в эстетической и инъекционной косметологии. Владею современными
+            методами аппаратного и ручного ухода, контурной пластики, ботулинотерапии,
+            биоревитализации и нитевого лифтинга.
+          </p>
+          <p class="body-text">
+            Коммуникабельна, легко нахожу общий язык с клиентами и коллегами, ответственно подхожу к
+            каждой процедуре, строго соблюдаю нормы асептики, антисептики и медицинские протоколы.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <strong>10+ лет</strong>
+              <span>практического стажа</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Klinika dr. Sattorov</strong>
+              <span>приём в г. Ташкенте</span>
+            </div>
+            <div class="highlight-item">
+              <strong>11+</strong>
+              <span>сертификатов школ</span>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <button type="button" class="btn btn--accent" data-open-booking>
+              ЗАПИСАТЬСЯ НА КОНСУЛЬТАЦИЮ
+            </button>
+            <a href="tel:+998775002112" class="btn btn--outline">+998 (77) 500-21-12</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="section section--gray" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Опыт работы и образование</h2>
+          <span class="section-heading__line" aria-hidden="true"></span>
+        </div>
+
+        <div class="two-col">
+          <div class="info-card">
+            <div class="info-card__tag">ОПЫТ РАБОТЫ</div>
+            <h3>Косметолог-эстетист, инъекционист</h3>
+            <div class="info-card__meta">Klinika dr. Sattorov | г. Ташкент | 2021 — настоящее время</div>
+            <ul class="clean-list">
+              <li>Консультирование и диагностика кожи лица и тела</li>
+              <li>Эстетические процедуры: чистка, пилинги, массажи, маски, депиляция</li>
+              <li>Инъекционные методики: ботулинотерапия, биоревитализация, мезотерапия, контурная пластика</li>
+              <li>Нитевой лифтинг (мезонити, нити COG, White Ever)</li>
+              <li>Работа на косметологическом оборудовании и аппаратах</li>
+              <li>Подбор индивидуального домашнего ухода</li>
+              <li>Соблюдение норм асептики, антисептики и медицинских стандартов</li>
+            </ul>
+          </div>
+
+          <div class="info-card">
+            <div class="info-card__tag">ОБРАЗОВАНИЕ</div>
+            <h3>Республиканский техникум общественного здоровья №2 имени Абу Али ибн Сино</h3>
+            <div class="info-card__meta">Специальность: Фельдшерское дело • 2022 — по н.в.</div>
+            <p class="body-text">
+              Системная медицинская подготовка гарантирует точное знание анатомии, безопасное
+              выполнение инъекционных и нитевых методик, грамотную оценку показаний и
+              противопоказаний.
+            </p>
+            <div class="info-card__note">
+              Все процедуры выполняются с использованием стерильных расходных материалов и
+              сертифицированных препаратов.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificates -->
+    <section class="section" id="certificates">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Сертификаты и повышение квалификации</h2>
+          <span class="section-heading__line" aria-hidden="true"></span>
+        </div>
+
+        <div class="filter-bar" id="certTabs" role="tablist" aria-label="Категории сертификатов">
+          <button type="button" class="filter-btn is-active" data-cert-filter="all" role="tab" aria-selected="true">
+            ВСЕ (11)
+          </button>
+          <button type="button" class="filter-btn" data-cert-filter="injection" role="tab" aria-selected="false">
+            ИНЪЕКЦИОННАЯ КОСМЕТОЛОГИЯ
+          </button>
+          <button type="button" class="filter-btn" data-cert-filter="care" role="tab" aria-selected="false">
+            АППАРАТНЫЕ И УХОДОВЫЕ
+          </button>
+          <button type="button" class="filter-btn" data-cert-filter="threads" role="tab" aria-selected="false">
+            НИТЕВОЙ ЛИФТИНГ
+          </button>
+        </div>
+
+        <div class="cert-grid" id="certGrid">
+          <div class="cert-item" data-cert-cat="injection">
+            <span>Инъекционная косметология</span>
+            <h3>Международная школа косметологии «BURDA»</h3>
+            <p>Косметолог-эстетист высшей категории, ботулинотерапия, мезотерапия, биоревитализация.</p>
+          </div>
+          <div class="cert-item" data-cert-cat="injection">
+            <span>Инъекционная косметология</span>
+            <h3>Клиника «MISSFILL»</h3>
+            <p>Повышение квалификации по ботулинотерапии и биоревитализации.</p>
+          </div>
+          <div class="cert-item" data-cert-cat="injection">
+            <span>Инъекционная косметология</span>
+            <h3>«Tomas Beauty Косметология»</h3>
+            <p>Работа с ботулотоксинами Rentox, Liztox.</p>
+          </div>
+          <div class="cert-item" data-cert-cat="injection">
+            <span>Инъекционная косметология</span>
+            <h3>Школа «Beauty Couch»</h3>
+            <p>Контурная пластика, глютеопластика, ботулинотерапия, мезодиссолюция.</p>
+          </div>
+
+          <div class="cert-item" data-cert-cat="care">
+            <span>Аппаратные и уходовые методики</span>
+            <h3>«GIGI Cosmetic Laboratories»</h3>
+            <p>Протоколы лечения акне, возрастных изменений, гиперпигментации.</p>
+          </div>
+          <div class="cert-item" data-cert-cat="care">
+            <span>Аппаратные и уходовые методики</span>
+            <h3>«Mesoestetic»</h3>
+            <p>Химические пилинги, методики Cosmelan и Dermamelan.</p>
+          </div>
+          <div class="cert-item" data-cert-cat="care">
+            <span>Аппаратные и уходовые методики</span>
+            <h3>«MCCM»</h3>
+            <p>Мезопрепараты, пилинги, профессиональная космецевтика.</p>
+          </div>
+          <div class="cert-item" data-cert-cat="care">
+            <span>Аппаратные и уходовые методики</span>
+            <h3>Учебный центр «АЗАИЛЯ»</h3>
+            <p>Нейромезолифтинг.</p>
+          </div>
+
+          <div class="cert-item" data-cert-cat="threads">
+            <span>Нитевой лифтинг</span>
+            <h3>Центр «KPROF for Professional»</h3>
+            <p>Тредлифтинг, мезонити.</p>
+          </div>
+          <div class="cert-item" data-cert-cat="threads">
+            <span>Нитевой лифтинг</span>
+            <h3>Школа «Beauty Couch»</h3>
+            <p>Подтяжка груди нитями «MONO», нити «COG».</p>
+          </div>
+          <div class="cert-item" data-cert-cat="threads">
+            <span>Нитевой лифтинг</span>
+            <h3>Сертификат по нитям «White Ever»</h3>
+            <p>Армирование лица.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--gray" id="faq">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Вопросы и ответы</h2>
+          <span class="section-heading__line" aria-hidden="true"></span>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="true">
+              <span>Как проходит первичная консультация?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__panel">
+              <p>
+                Проводится диагностика кожи лица и тела, сбор анамнеза, исключение противопоказаний и
+                подбор индивидуального плана процедур и домашнего ухода.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="false">
+              <span>Какие препараты применяются в работе?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__panel" hidden>
+              <p>
+                Только сертифицированные препараты и линии: ботулотоксины Rentox, Liztox,
+                космецевтика и пилинги GIGI, Mesoestetic (Cosmelan, Dermamelan), MCCM, нити MONO,
+                COG и White Ever.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-item__trigger" aria-expanded="false">
+              <span>Как записаться на приём?</span>
+              <span class="faq-item__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-item__panel" hidden>
+              <p>
+                Вы можете позвонить по телефону +998 (77) 500-21-12, написать в Telegram
+                <a href="https://t.me/sara_sara_21" target="_blank" rel="noopener noreferrer">@sara_sara_21</a>,
+                в Instagram
+                <a href="https://www.instagram.com/sara_cosmetolog_21?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">@sara_cosmetolog_21</a>
+                или оставить заявку прямо на сайте.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Контакты</h2>
+          <span class="section-heading__line" aria-hidden="true"></span>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contacts-info">
+            <div class="contact-row">
+              <span>Специалист</span>
+              <strong>Кахарова Сарвиноз Хамидовна (Cosmetolog Sara)</strong>
+            </div>
+            <div class="contact-row">
+              <span>Место приёма</span>
+              <strong>Klinika dr. Sattorov, г. Ташкент</strong>
+            </div>
+            <div class="contact-row">
+              <span>Телефон</span>
+              <a href="tel:+998775002112"><strong>+998 (77) 500-21-12</strong></a>
+            </div>
+            <div class="contact-row">
+              <span>Email</span>
+              <a href="mailto:saraakramova21@gmail.com"><strong>saraakramova21@gmail.com</strong></a>
+            </div>
+            <div class="contact-row">
+              <span>Telegram</span>
+              <a href="https://t.me/sara_sara_21" target="_blank" rel="noopener noreferrer">
+                <strong>@sara_sara_21</strong>
+              </a>
+            </div>
+            <div class="contact-row">
+              <span>Instagram</span>
+              <a
+                href="https://www.instagram.com/sara_cosmetolog_21?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <strong>@sara_cosmetolog_21</strong>
+              </a>
+            </div>
+          </div>
+
+          <form class="booking-form" id="inlineBookingForm" novalidate>
+            <h3>Запись на консультацию</h3>
+            <label class="field">
+              <span>Ваше имя *</span>
+              <input type="text" name="name" placeholder="Введите имя" required />
+            </label>
+            <label class="field">
+              <span>Телефон *</span>
+              <input type="tel" name="phone" placeholder="+998 (__) ___-__-__" required />
+            </label>
+            <label class="field">
+              <span>Процедура</span>
+              <select name="procedure">
+                <option value="Консультация и диагностика кожи">Консультация и диагностика кожи</option>
+                <option value="Ботулинотерапия">Ботулинотерапия</option>
+                <option value="Мезотерапия и биоревитализация">Мезотерапия и биоревитализация</option>
+                <option value="Контурная пластика">Контурная пластика</option>
+                <option value="Нитевой лифтинг (COG, MONO, White Ever)">Нитевой лифтинг (COG, MONO, White Ever)</option>
+                <option value="Аппаратная косметология">Аппаратная косметология</option>
+                <option value="Чистка и пилинги">Чистка и пилинги</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Комментарий</span>
+              <textarea name="comment" rows="3" placeholder="Желаемая дата или вопрос"></textarea>
+            </label>
+            <button type="submit" class="btn btn--accent btn--full">ОТПРАВИТЬ ЗАЯВКУ</button>
+            <div class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>© 2026 Cosmetolog Sara — Кахарова Сарвиноз Хамидовна. Klinika dr. Sattorov, г. Ташкент.</div>
+      <div>
+        <a href="tel:+998775002112">+998 (77) 500-21-12</a> •
+        <a href="https://t.me/sara_sara_21" target="_blank" rel="noopener noreferrer">Telegram: @sara_sara_21</a> •
+        <a
+          href="https://www.instagram.com/sara_cosmetolog_21?utm_source=ig_web_button_share_sheet&dmpr=ZDNlZDc0MzIxNw=="
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Instagram: @sara_cosmetolog_21
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Scroll-to-Top Button (Sky Blue like reference) -->
+  <a href="#top" class="scroll-top" id="scrollTopBtn" aria-label="Наверх">⌃</a>
+
+  <!-- Service Details Modal -->
+  <div class="modal" id="serviceInfoModal" role="dialog" aria-modal="true" aria-labelledby="serviceInfoTitle" hidden>
+    <div class="modal__backdrop" data-close-service-info></div>
+    <div class="modal__dialog modal__dialog--wide">
+      <button type="button" class="modal__close" data-close-service-info aria-label="Закрыть">×</button>
+      <div class="service-info__cat" id="serviceInfoCat"></div>
+      <h3 class="modal__title" id="serviceInfoTitle"></h3>
+      <p class="service-info__desc" id="serviceInfoDesc"></p>
+
+      <div class="service-info__grid">
+        <div class="service-info__block">
+          <h4>Показания</h4>
+          <ul class="clean-list" id="serviceInfoIndications"></ul>
+        </div>
+        <div class="service-info__block">
+          <h4>Детали процедуры</h4>
+          <div class="service-info__meta">
+            <div><span>Препараты / методика:</span> <strong id="serviceInfoMethod"></strong></div>
+            <div><span>Длительность:</span> <strong id="serviceInfoDuration"></strong></div>
+            <div><span>Рекомендованный курс:</span> <strong id="serviceInfoCourse"></strong></div>
+          </div>
+          <p class="service-info__note" id="serviceInfoNote"></p>
+        </div>
+      </div>
+
+      <div class="service-info__footer">
+        <button type="button" class="btn btn--accent" id="serviceInfoBookBtn">
+          ЗАПИСАТЬСЯ НА ЭТУ ПРОЦЕДУРУ
+        </button>
+        <button type="button" class="btn btn--outline" data-close-service-info>
+          ЗАКРЫТЬ
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Booking Modal -->
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-close-booking></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-booking aria-label="Закрыть">×</button>
+      <h3 class="modal__title" id="modalTitle">Запись на приём</h3>
+      <p class="modal__sub">Кахарова Сарвиноз Хамидовна • Klinika dr. Sattorov • +998 (77) 500-21-12</p>
+      <form class="booking-form" id="modalBookingForm" novalidate>
+        <label class="field">
+          <span>Ваше имя *</span>
+          <input type="text" name="name" placeholder="Введите имя" required />
+        </label>
+        <label class="field">
+          <span>Телефон *</span>
+          <input type="tel" name="phone" placeholder="+998 (__) ___-__-__" required />
+        </label>
+        <label class="field">
+          <span>Процедура</span>
+          <select name="procedure" id="modalProcedureSelect">
+            <option value="Консультация и диагностика кожи">Консультация и диагностика кожи</option>
+            <option value="Ботулинотерапия">Ботулинотерапия</option>
+            <option value="Мезотерапия и биоревитализация">Мезотерапия и биоревитализация</option>
+            <option value="Биоревитализация и мезотерапия">Биоревитализация и мезотерапия</option>
+            <option value="Контурная пластика">Контурная пластика</option>
+            <option value="Нитевой лифтинг (COG, MONO, White Ever)">Нитевой лифтинг (COG, MONO, White Ever)</option>
+            <option value="Армирование лица нитями White Ever">Армирование лица нитями White Ever</option>
+            <option value="Аппаратная косметология">Аппаратная косметология</option>
+            <option value="Аппаратная косметология и диагностика кожи">Аппаратная косметология и диагностика кожи</option>
+            <option value="Чистка и пилинги">Чистка и пилинги</option>
+            <option value="Чистка лица, массажи, маски и депиляция">Чистка лица, массажи, маски и депиляция</option>
+            <option value="Химические пилинги и лечение гиперпигментации">Химические пилинги и лечение гиперпигментации</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Комментарий</span>
+          <textarea name="comment" rows="2" placeholder="Удобное время или вопрос"></textarea>
+        </label>
+        <button type="submit" class="btn btn--accent btn--full">ПОДТВЕРДИТЬ ЗАПИСЬ</button>
+        <div class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Auth Modal (Login & Registration) -->
+  <div class="modal" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle" hidden>
+    <div class="modal__backdrop" data-close-auth></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-close-auth aria-label="Закрыть">×</button>
+      <div class="auth-tabs" role="tablist">
+        <button type="button" class="auth-tab is-active" data-auth-tab="login" role="tab" aria-selected="true">
+          Вход
+        </button>
+        <button type="button" class="auth-tab" data-auth-tab="register" role="tab" aria-selected="false">
+          Регистрация
+        </button>
+      </div>
+
+      <!-- Login Form -->
+      <form class="booking-form auth-form" id="loginForm" novalidate>
+        <h3 class="modal__title" id="authModalTitle">Вход в кабинет</h3>
+        <p class="modal__sub">Доступ к личному кабинету и админ-панели</p>
+        <label class="field">
+          <span>Email или телефон *</span>
+          <input type="text" name="login" placeholder="saraakramova21@gmail.com" required />
+        </label>
+        <label class="field">
+          <span>Пароль *</span>
+          <input type="password" name="password" placeholder="Введите пароль" required />
+        </label>
+        <div class="auth-hint">
+          Демо-доступ администратора: <strong>saraakramova21@gmail.com</strong> / <strong>sara2026</strong>
+        </div>
+        <button type="submit" class="btn btn--warm btn--full">ВОЙТИ</button>
+        <div class="form-status" role="status" aria-live="polite"></div>
+      </form>
+
+      <!-- Register Form -->
+      <form class="booking-form auth-form" id="registerForm" hidden novalidate>
+        <h3 class="modal__title">Регистрация</h3>
+        <p class="modal__sub">Создайте аккаунт для записи или управления услугами</p>
+        <label class="field">
+          <span>Имя и фамилия *</span>
+          <input type="text" name="name" placeholder="Например, Мадина Каримова" required />
+        </label>
+        <label class="field">
+          <span>Email или телефон *</span>
+          <input type="text" name="login" placeholder="+998 (__) ___-__-__ или email" required />
+        </label>
+        <label class="field">
+          <span>Пароль *</span>
+          <input type="password" name="password" placeholder="Минимум 4 символа" required />
+        </label>
+        <label class="field">
+          <span>Роль аккаунта</span>
+          <select name="role">
+            <option value="client">Клиент</option>
+            <option value="admin">Администратор (доступ к админ-панели)</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn--warm btn--full">ЗАРЕГИСТРИРОВАТЬСЯ</button>
+        <div class="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin Panel with Sidebar -->
+  <div class="admin-overlay" id="adminPanel" hidden>
+    <aside class="admin-sidebar" id="adminSidebar" aria-label="Меню админ-панели">
+      <div class="admin-sidebar__brand">
+        <div>
+          <strong>Cosmetolog Sara</strong>
+          <span>Кабинет управления</span>
+        </div>
+        <button type="button" class="admin-sidebar__close" id="adminSidebarCloseBtn" aria-label="Закрыть меню">×</button>
+      </div>
+
+      <div class="admin-db-badge" id="adminDbBadge">
+        <span class="db-dot"></span>
+        <span id="adminDbBadgeText">Локальная БД</span>
+      </div>
+
+      <nav class="admin-nav">
+        <button type="button" class="admin-nav__item is-active" data-admin-tab="stats">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M4 20h16M7 16v-5M12 16V7M17 16v-8" />
+          </svg>
+          <span>Статистика</span>
+        </button>
+        <button type="button" class="admin-nav__item" data-admin-tab="services">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h10" />
+          </svg>
+          <span>Услуги и прайс</span>
+        </button>
+        <button type="button" class="admin-nav__item" data-admin-tab="bookings">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="16" rx="2" />
+            <path d="M8 3v4M16 3v4M3 10h18" />
+          </svg>
+          <span>Заявки с сайта</span>
+          <em class="admin-nav__count" id="navBookingCount">0</em>
+        </button>
+        <button type="button" class="admin-nav__item" data-admin-tab="users">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <circle cx="9" cy="8" r="3.5" />
+            <path d="M3 19c0-3 2.7-5 6-5s6 2 6 5M17 11a2.5 2.5 0 1 0 0-5M19 19c0-2.1-1.3-3.8-3.2-4.5" />
+          </svg>
+          <span>Пользователи</span>
+        </button>
+        <button type="button" class="admin-nav__item" data-admin-tab="supabase">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <ellipse cx="12" cy="6" rx="7" ry="3" />
+            <path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6" />
+          </svg>
+          <span>Supabase БД</span>
+        </button>
+      </nav>
+
+      <div class="admin-sidebar__footer">
+        <div class="admin-user-info" id="adminUserInfo"></div>
+        <button type="button" class="btn btn--outline btn--full" id="closeAdminBtn">
+          ВЕРНУТЬСЯ НА САЙТ
+        </button>
+        <button type="button" class="btn btn--warm btn--full" id="adminLogoutBtn">
+          ВЫЙТИ
+        </button>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <div class="admin-mobile-bar">
+        <button type="button" class="btn-sm" id="adminMobileMenuBtn">☰ Меню</button>
+        <strong>Админ-панель Cosmetolog Sara</strong>
+      </div>
+
+      <!-- Tab 1: Real Statistics -->
+      <section class="admin-section" data-admin-section="stats">
+        <div class="admin-header">
+          <div>
+            <h2>Статистика клиники и сайта</h2>
+            <p>Реальные показатели на основе текущих услуг, заявок и регистраций</p>
+          </div>
+          <button type="button" class="btn btn--outline" id="refreshStatsBtn">
+            ОБНОВИТЬ ДАННЫЕ
+          </button>
+        </div>
+
+        <div class="admin-kpis">
+          <div class="kpi-card">
+            <div class="kpi-card__top">
+              <span>Активных услуг</span>
+              <span class="kpi-icon">✦</span>
+            </div>
+            <strong id="kpiServices">0</strong>
+            <small>отображаются в каталоге</small>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__top">
+              <span>Всего заявок</span>
+              <span class="kpi-icon">✉</span>
+            </div>
+            <strong id="kpiBookings">0</strong>
+            <small id="kpiNewBookings">новых: 0</small>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__top">
+              <span>Пользователей</span>
+              <span class="kpi-icon">☺</span>
+            </div>
+            <strong id="kpiUsers">0</strong>
+            <small>клиенты и админы</small>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__top">
+              <span>Просмотров сайта</span>
+              <span class="kpi-icon">◎</span>
+            </div>
+            <strong id="kpiViews">0</strong>
+            <small>реальные визиты</small>
+          </div>
+        </div>
+
+        <div class="admin-grid-two">
+          <div class="admin-card">
+            <h3>Услуги по направлениям</h3>
+            <div class="bar-chart" id="statsCategoryChart"></div>
+          </div>
+
+          <div class="admin-card">
+            <h3>Последние заявки</h3>
+            <div class="admin-recent-list" id="statsRecentBookings"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tab 2: Services CRUD -->
+      <section class="admin-section" data-admin-section="services" hidden>
+        <div class="admin-header">
+          <div>
+            <h2>Управление услугами</h2>
+            <p>Добавляйте новые процедуры или редактируйте существующие — изменения сразу появятся на сайте</p>
+          </div>
+          <button type="button" class="btn btn--warm" id="addNewServiceBtn">
+            + ДОБАВИТЬ УСЛУГУ
+          </button>
+        </div>
+
+        <form class="admin-card admin-form" id="serviceEditorForm" hidden>
+          <h3 id="serviceEditorTitle">Новая услуга</h3>
+          <input type="hidden" name="id" />
+          <div class="admin-form__grid">
+            <label class="field">
+              <span>Название услуги *</span>
+              <input type="text" name="title" placeholder="Например, Плазмолифтинг" required />
+            </label>
+            <label class="field">
+              <span>Категория *</span>
+              <select name="category" required>
+                <option value="injection">Инъекционная косметология</option>
+                <option value="threads">Нитевой лифтинг</option>
+                <option value="aesthetic">Эстетика и уход</option>
+                <option value="hardware">Аппаратные методики</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Препараты / методика</span>
+              <input type="text" name="method" placeholder="Например, Сертифицированные препараты" />
+            </label>
+            <label class="field">
+              <span>Длительность</span>
+              <input type="text" name="duration" placeholder="Например, 45–60 минут" />
+            </label>
+            <label class="field">
+              <span>Рекомендованный курс</span>
+              <input type="text" name="course" placeholder="Например, 3–4 процедуры" />
+            </label>
+            <label class="field">
+              <span>Примечание</span>
+              <input type="text" name="note" placeholder="Рекомендации после процедуры" />
+            </label>
+          </div>
+          <label class="field">
+            <span>Краткое и подробное описание *</span>
+            <textarea name="desc" rows="2" placeholder="Описание процедуры для карточки и окна информации" required></textarea>
+          </label>
+          <label class="field">
+            <span>Показания (каждое с новой строки)</span>
+            <textarea name="indications" rows="3" placeholder="Сухость кожи&#10;Снижение тонуса"></textarea>
+          </label>
+          <div class="admin-form__actions">
+            <button type="submit" class="btn btn--warm">СОХРАНИТЬ УСЛУГУ</button>
+            <button type="button" class="btn btn--outline" id="cancelServiceEditBtn">ОТМЕНА</button>
+          </div>
+        </form>
+
+        <div class="admin-toolbar">
+          <input type="search" id="adminServiceSearch" class="admin-search" placeholder="Поиск услуги по названию или категории..." />
+        </div>
+
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Название</th>
+                <th>Категория</th>
+                <th>Длительность</th>
+                <th>Действия</th>
+              </tr>
+            </thead>
+            <tbody id="adminServicesTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Tab 3: Bookings -->
+      <section class="admin-section" data-admin-section="bookings" hidden>
+        <div class="admin-header">
+          <div>
+            <h2>Заявки на приём</h2>
+            <p>Все заявки, отправленные через формы сайта (также дублируются в Telegram-бот)</p>
+          </div>
+        </div>
+
+        <div class="admin-toolbar">
+          <input type="search" id="adminBookingSearch" class="admin-search" placeholder="Поиск по имени, телефону или процедуре..." />
+        </div>
+
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Дата</th>
+                <th>Клиент</th>
+                <th>Телефон</th>
+                <th>Процедура</th>
+                <th>Статус</th>
+                <th>Действия</th>
+              </tr>
+            </thead>
+            <tbody id="adminBookingsTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Tab 4: Users -->
+      <section class="admin-section" data-admin-section="users" hidden>
+        <div class="admin-header">
+          <div>
+            <h2>Пользователи</h2>
+            <p>Зарегистрированные клиенты и администраторы</p>
+          </div>
+        </div>
+
+        <div class="admin-table-wrap">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Имя</th>
+                <th>Логин (Email / Телефон)</th>
+                <th>Роль</th>
+                <th>Дата регистрации</th>
+              </tr>
+            </thead>
+            <tbody id="adminUsersTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Tab 5: Supabase Database Connection -->
+      <section class="admin-section" data-admin-section="supabase" hidden>
+        <div class="admin-header">
+          <div>
+            <h2>Подключение к Supabase</h2>
+            <p>Храните услуги, заявки, просмотры и пользователей в облачной базе данных PostgreSQL</p>
+          </div>
+        </div>
+
+        <div class="admin-grid-two">
+          <form class="admin-card admin-form" id="supabaseConfigForm">
+            <h3>Ключи проекта Supabase</h3>
+            <label class="field">
+              <span>Project URL *</span>
+              <input type="url" name="url" placeholder="https://xxxxxxxxxxxx.supabase.co" required />
+            </label>
+            <label class="field">
+              <span>Publishable / Anon Key *</span>
+              <input type="text" name="anonKey" placeholder="eyJhbGciOiJIUzI1NiIs..." required />
+            </label>
+            <div class="admin-form__actions">
+              <button type="submit" class="btn btn--warm">ПОДКЛЮЧИТЬ SUPABASE</button>
+              <button type="button" class="btn btn--outline" id="syncServicesToSupabaseBtn">
+                СИНХРОНИЗИРОВАТЬ УСЛУГИ В БД
+              </button>
+              <button type="button" class="btn-sm btn-sm--danger" id="disconnectSupabaseBtn">
+                ОТКЛЮЧИТЬ
+              </button>
+            </div>
+            <div class="form-status" id="supabaseStatusBox" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="admin-card">
+            <h3>Быстрая настройка таблиц</h3>
+            <p class="body-text">
+              1. Откройте ваш проект в <strong>Supabase Dashboard → SQL Editor</strong>.<br />
+              2. Выполните SQL из файла <code>supabase/schema.sql</code> (создаёт таблицы <code>services</code>, <code>bookings</code>, <code>site_metrics</code> и RLS-политики).<br />
+              3. Скопируйте <strong>Project URL</strong> и <strong>anon public key</strong> из <em>Project Settings → API</em> и вставьте слева.<br />
+              4. Нажмите <strong>«Синхронизировать услуги в БД»</strong>, чтобы перенести текущий каталог процедур в Supabase.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
